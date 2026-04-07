@@ -1,0 +1,12 @@
+.vscode/
+
+*.log
+*.tmp
+*.bak
+*.orig
+
+.env
+*.keystore
+*.jks
+
+.gradle-cache/
